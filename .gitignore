@@ -137,3 +137,22 @@ e2e/go.work.sum
 
 .cache
 compile_commands.json
+
+# Custom modules
+!/modules/mod-playerbots
+!/modules/mod-multibot-bridge
+!/modules/mod-player-bot-level-brackets
+!/modules/mod-dungeon-clear
+!/modules/mod-ale
+!/modules/mod-ah-bot-plus
+!/modules/mod-individual-progression
+!/modules/mod-character-services
+!/modules/mod-starter-guild
+!/modules/mod-account-achievements
+!/modules/mod-guildhouse
+!/modules/mod-quest-loot-party
+!/modules/mod-no-hearthstone-cooldown
+
+# Custom patches
+!/patches/*/*.patch
+!/patches/*.patch

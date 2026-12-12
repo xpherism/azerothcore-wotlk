@@ -1,0 +1,39 @@
+[submodule "modules/mod-playerbots"]
+	path = modules/mod-playerbots
+	url = https://github.com/mod-playerbots/mod-playerbots.git
+[submodule "modules/mod-ale"]
+	path = modules/mod-ale
+	url = https://github.com/azerothcore/mod-ale.git
+[submodule "modules/mod-multibot-bridge"]
+	path = modules/mod-multibot-bridge
+	url = https://github.com/Wishmaster117/mod-multibot-bridge
+[submodule "modules/mod-dungeon-clear"]
+	path = modules/mod-dungeon-clear
+	url = https://github.com/jrad7/mod-dungeon-clear
+[submodule "modules/mod-player-bot-level-brackets"]
+	path = modules/mod-player-bot-level-brackets
+	url = https://github.com/DustinHendrickson/mod-player-bot-level-brackets
+[submodule "modules/mod-starter-guild"]
+	path = modules/mod-starter-guild
+	url = https://github.com/azerothcore/mod-starter-guild
+[submodule "modules/mod-account-achievements"]
+	path = modules/mod-account-achievements
+	url = https://github.com/azerothcore/mod-account-achievements
+[submodule "modules/mod-guildhouse"]
+	path = modules/mod-guildhouse
+	url = https://github.com/azerothcore/mod-guildhouse
+[submodule "modules/mod-ah-bot-plus"]
+	path = modules/mod-ah-bot-plus
+	url = https://github.com/NathanHandley/mod-ah-bot-plus.git
+[submodule "modules/mod-quest-loot-party"]
+	path = modules/mod-quest-loot-party
+	url = https://github.com/pangolp/mod-quest-loot-party
+[submodule "modules/mod-no-hearthstone-cooldown"]
+	path = modules/mod-no-hearthstone-cooldown
+	url = https://github.com/BytesGalore/mod-no-hearthstone-cooldown.git
+[submodule "modules/mod-character-services"]
+	path = modules/mod-character-services
+	url = https://github.com/Grimfeather/mod-character-services.git
+[submodule "modules/mod-individual-progression"]
+	path = modules/mod-individual-progression
+	url = https://github.com/Grimfeather/mod-individual-progression
